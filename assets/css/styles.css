@@ -1,0 +1,231 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #eff1f33e;
+    font-family: 'Poppins', sans-serif
+}
+
+.container {
+    padding: 3rem;
+}
+
+.cards-group {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: 15vh 35vh 35vh;
+    gap: 1.5rem;
+}
+
+.span {
+    grid-column: 1 / -1;
+}
+
+.span-2 {
+    grid-column: span 2;
+}
+
+.span-3 {
+    grid-column: span 3;
+}
+
+.span-5 {
+    grid-column: span 5;
+}
+
+.card {
+    border: 1px solid lightgrey;
+    border-radius: 15px;
+    box-shadow: 0 0 2px lightgray;
+    background-color: #fff;
+}
+
+.card .card-header {
+    height: 20%;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card .card-header .title-header {
+    font-weight: 500;
+}
+
+.card .card-header .icons-header {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.card .card-header .buttons-header {
+    padding: 5px 6px;
+    background-color: rgb(247, 244, 244);
+    display: flex;
+    gap: 1rem;
+    border-radius: 10px;
+}
+
+.card .card-header .buttons-header button {
+    border: none;
+    padding: 7px 15px;
+    background: transparent;
+    font-weight: bold;
+}
+
+.card .card-header .buttons-header button:hover {
+    cursor: pointer;
+    background-color: #fff;
+    border-radius: 8px;
+}
+
+.bg-primary {
+    background-color: #005EB8;
+    color: #fff;
+}
+
+.text-danger {
+    color: darkred;
+}
+
+.text-primary {
+    color: #005EB8
+}
+
+.text-secondary {
+    color: grey;
+}
+
+.card .card-header .buttons-header button.active {
+    background-color: #fff;
+    color: #005EB8;
+}
+
+.card-body table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.card-body table thead tr {
+    font-size: .75rem;
+    padding: 10px 7px;
+    background-color: #eff1f33e;
+    height: 40px;
+    border-top: 1px solid lightgrey;
+    border-bottom: 1px solid lightgrey;
+}
+
+.card-body table tbody tr td {
+    font-size: .75rem;
+    padding: 10px 7px;
+}
+
+.card-body table tbody tr:hover {
+    background-color: #f0f9ff;
+    cursor: pointer;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-primary {
+    color: #005EB8
+}
+
+.text-secondary {
+    color: lightslategray;
+}
+
+.badge-secondary {
+    background-color: #eff1f3ce;
+    padding: .175rem .55rem;
+    border-radius: 15px;
+}
+
+.fw-bold {
+    font-weight: bold;
+}
+
+dialog {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    animation: fadeIn 0.3s ease-out;
+}
+
+dialog::backdrop {
+    background: rgba(0,0,0,0.4);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 400;
+}
+
+.form-control {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.p-1rem {
+    padding: 1rem;
+}
+
+.border-t {
+    border-top: 1px solid lightgray;
+}
+
+.border-b {
+    border-bottom: 1px solid lightgray;
+}
+
+.dialog-sm {
+    width: 400px;
+}
+
+.dialog-md {
+    width: 600px;
+}
+
+.btn {
+    width: fit-content;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+}
+
+.btn-secondary {
+    background-color: #007bff;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
